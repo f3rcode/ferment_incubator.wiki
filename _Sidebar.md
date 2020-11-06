@@ -1,1 +1,1 @@
-Something[About HW](https://github.com/f3rcode/ferment_incubator/wiki/About-HW)
+[About HW](https://github.com/f3rcode/ferment_incubator/wiki/About-HW)
