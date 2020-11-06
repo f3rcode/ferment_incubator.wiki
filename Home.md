@@ -10,9 +10,7 @@
 
 [About HW](https://github.com/f3rcode/ferment_incubator/wiki/About-HW)
 
-### About SW
-
-#### External libraries
+[About HW](https://github.com/f3rcode/ferment_incubator/wiki/About-SW)
 
 ## License
 **GPLv3**
