@@ -1,8 +1,6 @@
 # Ferment incubator Wiki
 
-##Index
-
-##Overview
+## Overview
 
 ## What is a ferment incubator?
 
