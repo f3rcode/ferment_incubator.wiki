@@ -8,7 +8,7 @@
 
 [About HW](https://github.com/f3rcode/ferment_incubator/wiki/About-HW)
 
-[About HW](https://github.com/f3rcode/ferment_incubator/wiki/About-SW)
+[About SW](https://github.com/f3rcode/ferment_incubator/wiki/About-SW)
 
 ## License
 **GPLv3**
