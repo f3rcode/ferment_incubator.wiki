@@ -1,18 +1,18 @@
-v1.00  
-By now, on this close to be commited version, an Arduino UNO controls the circuitry, part of it assembled on a protoboard and the other part is just independent modules.  
+v3.0.0 
+By now, an ATMega328P controls the circuitry.  
 
-Next versions will add:  
+## Modules
 
--ATMega328P+oscillator  
--LCD screen and buttons  
--I2C module (so most of Arduino pins wich LCD screen would use can be available)  
--PWM controlled AC Dimmer module (to improve temperature balance)  
+- A main PCB where the ATMega328p and its corresponding oscillator are integrated. An Arduino UNO could be used instead.
+- LCD screen along with an I2C module (so most of Arduino pins which LCD screen would use can be available).
+- AC Dimmer module (instead of a relay, so now temperature can be controlled more accurately).
+version 1.0.1 is controlled by means of a relay, but it doesn't have any menu.
   
 ## Actuators  
   
 - **Ceramic heat lamp**:  
   
-30W ceramic heater and very high heat efficiency.  
+30W ceramic heater, which has a very high heat efficiency.  
 Measures: 55mm in depth and 40mm diameter
 
 ## Sensors
@@ -27,11 +27,10 @@ Measures: 55mm in depth and 40mm diameter
 
 ## Modules
 
-- **Relay module**: 5v, 1 channel
+Dimmer (RobotDyn brand).
+A Relay module (5v, 1 channel) was used in v1.0.1
 
 ## At least but not less
 
 - 30 Liter Cool Box
 - Ceramic socket
-
-To be continued ;)
